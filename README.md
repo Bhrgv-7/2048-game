@@ -51,7 +51,7 @@ one edge.
 
 ## Install (APK)
 
-1. Download [`Game2048-v16.apk`](Game2048-v16.apk) from this repository.
+1. Download [`Game2048-v17.apk`](Game2048-v17.apk) from this repository.
 2. Open it from your phone's **Files / Downloads** app and tap **Install**.
    If Android asks, allow installs from that app ("Install unknown apps").
 3. If a file manager shows the APK as a document/PDF, open it with
