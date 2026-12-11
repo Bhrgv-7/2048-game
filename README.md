@@ -6,25 +6,33 @@ the lakhs.
 
 ![Gameplay](screenshot.png)
 
-**Latest release: v1.3** — download [`Game2048-v13.apk`](Game2048-v13.apk)
+![2048 logo](logo.png)
+
+**Latest release: v1.7** — download [`Game2048-v17.apk`](Game2048-v17.apk)
 and install it on your Android phone.
 
 ## Features
 
 - Classic cream/taupe 2048 look: big bold title, SCORE / HIGH SCORE boxes,
   undo and restart buttons, rounded tiles with the original colour palette
+- Smooth tile movement: tiles visibly slide into place (~110 ms), new
+  tiles grow in, and the score counts up
 - Swipe in any direction to slide all tiles; equal tiles merge into one tile
   of double value, and the tile colour changes as the value grows
   (2 → 4 → 8 → 16 → 32 → 64 → 128 → 256 → 512 → 1024 → 2048 → 4096 → …)
 - **Win and continue:** making the 2048 tile shows a "YOU WIN!" screen —
   tap anywhere to close it and keep playing endlessly (4096, 8192, 16384…)
   to push your score into the lakhs. The win screen shows only once per game
+- **Progress saved:** board, score and undo state persist — close and reopen
+  the app and your game is exactly where you left it (restart starts fresh)
+- **Loading screen:** BHRGV DESIGNS splash with logo, shine sweep and loading
+  bar for 1.5 seconds on launch
 - **Persistent high score:** stored on the device, it stays until you beat it —
   it never resets on a new game, restart, or app update
 - Undo (one step back) and restart buttons
 - Game over detection when the board is full and no merges are possible
 - New tiles spawn after every valid move: 2 (90% chance) or 4 (10% chance)
-- Small and light: the APK is about 677 KB, no ads, no internet permission,
+- Small and light: the APK is about 1 MB, no ads, no internet permission,
   no accounts — everything runs offline on the device
 - Patch updates install over the existing app; your high score is preserved
 
@@ -43,7 +51,7 @@ one edge.
 
 ## Install (APK)
 
-1. Download [`Game2048-v13.apk`](Game2048-v13.apk) from this repository.
+1. Download [`Game2048-v16.apk`](Game2048-v16.apk) from this repository.
 2. Open it from your phone's **Files / Downloads** app and tap **Install**.
    If Android asks, allow installs from that app ("Install unknown apps").
 3. If a file manager shows the APK as a document/PDF, open it with
@@ -84,13 +92,32 @@ tests/
 
 ## Tests
 
-The game logic is covered by JVM tests (31 checks) plus a 500-game stress
+The game logic is covered by JVM tests (46 checks) plus a 500-game stress
 run, including: sliding in all four directions, merge rules (no chain
 merges), undo/restart, game-over detection, win overlay showing once,
 continuing past 2048 (2048+2048=4096, 4096+4096=8192), and scores crossing
 10 lakh (1,000,000).
 
 ## Version history
+
+- **v1.7** — BHRGV DESIGNS loading screen (1.5s, logo, shine sweep on text,
+  gold loading bar) and full game-state persistence: board/score/win/
+  game-over/undo restore exactly after closing and reopening. Patch update
+  over v1.6, high score preserved.
+
+- **v1.6** — Merged tile number and colour now switch directly/instantly at
+  collision (2+2 becomes 4 immediately, no number transition). Smooth slide,
+  spawn grow-in and score count-up unchanged. Patch update over v1.5, high
+  score preserved.
+
+- **v1.5** — New app icon: simple sober gold 2048 tile logo on a light
+  yellow/ochre background with tile reflection (adaptive icon + all
+  densities). No gameplay changes. Patch update over v1.4, high score
+  preserved.
+
+- **v1.4** — Smooth tile movement: short ~110 ms slide animation when tiles
+  move/collide, subtle spawn grow-in, score count-up. No gameplay changes.
+  Patch update over v1.3, high score preserved.
 
 - **v1.3** — Win-and-continue: "YOU WIN!" overlay closes on tap and the game
   continues endlessly past 2048; colours for 4096–32768 tiles; score text
